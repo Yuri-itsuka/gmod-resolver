@@ -1,0 +1,13 @@
+{
+  "name": "gmod-resolver",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2",
+    "@distube/ytdl-core": "^4.13.4",
+    "soundcloud-scraper": "^5.0.3"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
